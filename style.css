@@ -59,8 +59,21 @@ img:hover{
     font-size: 4rem;
 }
 
-.msg{
-    color: #FC6471;
-    font-size: 2rem;
+.msg-container2 {
     margin-top: 5rem;
+}
+.msg{
+    color:antiquewhite;
+    font-size: 2rem;
+    background-color:rgb(72, 118, 209);
+    display: inline;
+    padding: 0.7rem;
+    border-radius: 0.6rem;
+    font-weight: 550;
+    font-style:oblique;
+
+}
+
+.msg:hover {
+    box-shadow: 0px 5px 10px rgba(64, 227, 239, 0.45);
 }
